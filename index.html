@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Events & Media | Premium Planners & Photographers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-camera-retro"></i> Lumina<span>Events</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Expertise</a></li>
+                <li><a href="#portfolio">Masterpieces</a></li>
+                <li><a href="#testimonials">Love Letters</a></li>
+                <li><a href="#booking">Book Us</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#booking" class="btn btn-gold">Check Availability</a>
+                <button class="mobile-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-script">Crafting Unforgettable Memories</span>
+            <h1>Where Your Dreams Take Center Stage</h1>
+            <p>Exclusive Event Planning, Bespoke Decor, and Cinematic Photography for those who desire nothing but absolute perfection.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-gold">View Portfolio</a>
+                <a href="https://wa.me/919920048859?text=Hi,%20I%20want%20to%20plan%20an%20event!" target="_blank" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Let's Chat</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>Scroll</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Our Services</span>
+                <h2 class="section-title">The Art of Celebration</h2>
+                <p class="section-desc">From intimate gatherings to grand galas, we meticulously design, plan, and capture every detail so you can live in the moment.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Wedding Planning">
+                    </div>
+                    <div class="service-content">
+                        <h3>Luxury Wedding Planning</h3>
+                        <p>Comprehensive planning, vendor management, and flawless day-of execution for your big day.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80" alt="Event Decor">
+                    </div>
+                    <div class="service-content">
+                        <h3>Bespoke Decor & Floral</h3>
+                        <p>Transforming ordinary venues into breathtaking landscapes with custom floral artistry and lighting.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80" alt="Photography">
+                    </div>
+                    <div class="service-content">
+                        <h3>Cinematic Photography</h3>
+                        <p>Capturing raw emotions and candid moments with high-end editorial style photography and videography.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1505369680577-4ff33a7e4ee3?auto=format&fit=crop&w=600&q=80" alt="Corporate Events">
+                    </div>
+                    <div class="service-content">
+                        <h3>Corporate Galas</h3>
+                        <p>Professional event management for product launches, award nights, and exclusive corporate retreats.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-darker" id="portfolio">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Our Masterpieces</span>
+                <h2 class="section-title">Captured Elegance</h2>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" onclick="filterGallery('all')">All</button>
+                <button class="filter-btn" onclick="filterGallery('weddings')">Weddings</button>
+                <button class="filter-btn" onclick="filterGallery('decor')">Decor</button>
+                <button class="filter-btn" onclick="filterGallery('corporate')">Corporate</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item weddings">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding Couple">
+                    <div class="item-overlay"><span>Royal Wedding</span></div>
+                </div>
+                <div class="gallery-item decor tall">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" alt="Floral Decor">
+                    <div class="item-overlay"><span>Floral Chandelier</span></div>
+                </div>
+                <div class="gallery-item corporate">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80" alt="Corporate Event">
+                    <div class="item-overlay"><span>Annual Tech Gala</span></div>
+                </div>
+                <div class="gallery-item weddings tall">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80" alt="Wedding Ring">
+                    <div class="item-overlay"><span>The Details</span></div>
+                </div>
+                <div class="gallery-item decor">
+                    <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80" alt="Table Setup">
+                    <div class="item-overlay"><span>Luxury Table Setup</span></div>
+                </div>
+                <div class="gallery-item weddings">
+                    <img src="https://images.unsplash.com/photo-1532712938730-4e36394d1bfc?auto=format&fit=crop&w=800&q=80" alt="Bridal">
+                    <div class="item-overlay"><span>Bridal Portraits</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Client Love</span>
+                <h2 class="section-title">Words From The Heart</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"Lumina Events turned our vision into reality. The decor was absolutely breathtaking, and the photos look like they belong in Vogue. True magicians!"</p>
+                    <div class="client-info">
+                        <h4>Ayesha & Rahul</h4>
+                        <span>Wedding Clients</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p>"Professional, detail-oriented, and highly creative. They managed our 500-person corporate gala flawlessly. We won't use anyone else."</p>
+                    <div class="client-info">
+                        <h4>Nexus Tech Corp</h4>
+                        <span>Corporate Partner</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+        <div class="container booking-container">
+            <div class="booking-text">
+                <span class="section-subtitle">Let's Create Magic</span>
+                <h2 class="section-title">Check Date Availability</h2>
+                <p>We take on a limited number of events each year to ensure every client receives our undivided attention. Reach out to reserve your date.</p>
+                
+                <div class="direct-contact mt-30">
+                    <div class="dc-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h5>Direct Hotline</h5>
+                            <p><strong>9920048859</strong></p>
+                        </div>
+                    </div>
+                    <div class="dc-item">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                        <div>
+                            <h5>Email Us</h5>
+                            <p>hello@luminaevents.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="booking-form-box">
+                <form onsubmit="event.preventDefault(); alert('Inquiry Sent! Our event director will review your details and contact you shortly.');">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" placeholder="First & Last Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="Mobile Number" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Event Type</label>
+                            <select required>
+                                <option value="">Select Event Type</option>
+                                <option>Wedding / Reception</option>
+                                <option>Corporate Gala / Launch</option>
+                                <option>Milestone Birthday / Anniversary</option>
+                                <option>Pre-Wedding / Photoshoot</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Estimated Date</label>
+                            <input type="date" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Approximate Guest Count</label>
+                        <select required>
+                            <option value="">Select Guests</option>
+                            <option>Intimate (Under 50)</option>
+                            <option>Medium (50 - 200)</option>
+                            <option>Grand (200 - 500)</option>
+                            <option>Massive (500+)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Tell Us About Your Vision</label>
+                        <textarea rows="4" placeholder="Themes, colors, locations, or any specific requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-block"><i class="fa-solid fa-paper-plane"></i> Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-camera-retro"></i> Lumina<span>Events</span>
+                </a>
+                <p>Curating luxury events, bespoke design, and timeless photography.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Expertise</a></li>
+                    <li><a href="#portfolio">Visual Portfolio</a></li>
+                    <li><a href="#booking">Book Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect</h4>
+                <p><i class="fa-solid fa-phone"></i> 9920048859</p>
+                <p><i class="fa-brands fa-whatsapp"></i> 9920048859</p>
+                <p><i class="fa-solid fa-envelope"></i> bookings@luminaevents.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumina Events & Media. All Rights Reserved. Designed by QwickDesk Solutions.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919920048859?text=Hi,%20I%20love%20your%20portfolio!%20I%20want%20to%20discuss%20an%20event." class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
